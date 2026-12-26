@@ -1,15 +1,15 @@
-# 🎬 React Movie Search App
+# 🎬 MoviePulse
 
 Адаптивное SPA-приложение для поиска фильмов и сериалов, построенное на **React 19**, **React Router v7** и **Vite** с использованием **TMDB API**.
 
 🇬🇧 [Read in English](./README.md)
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://maershaa.github.io/React-Movie-Search-App/)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://maershaa.github.io/MoviePulse/)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
 
-🔗 **Демо:** https://maershaa.github.io/React-Movie-Search-App/
+🔗 **Демо:** https://maershaa.github.io/MoviePulse/
 
 ---
 
@@ -88,8 +88,8 @@ Feature-based структура делает каждый домен самод
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/maershaa/React-Movie-Search-App.git
-cd React-Movie-Search-App
+git clone https://github.com/maershaa/MoviePulse.git
+cd MoviePulse
 ```
 
 ### 2. Установка зависимостей

@@ -45,7 +45,7 @@ import App from './App';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter basename="/React-Movie-Search-App/">
+    <BrowserRouter basename="/MoviePulse/">
       //!!!
       <App />
     </BrowserRouter>
@@ -442,7 +442,7 @@ function App() {
 # 📌 17. Структура проекта
 
 ```bash
-react-movie-search-app/
+moviepulse/
 ├── public/
 ├── src/
 │   ├── api/

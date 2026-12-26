@@ -1,15 +1,15 @@
-# 🎬 React Movie Search App
+# 🎬 MoviePulse
 
 A responsive SPA for searching movies and TV series, built with **React 19**, **React Router v7** and **Vite**, powered by the **TMDB API**.
 
 🇷🇺 [Читать на русском](./README.ru.md)
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://maershaa.github.io/React-Movie-Search-App/)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://maershaa.github.io/MoviePulse/)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
 
-🔗 **Live Demo:** https://maershaa.github.io/React-Movie-Search-App/
+🔗 **Live Demo:** https://maershaa.github.io/MoviePulse/
 
 ---
 
@@ -88,8 +88,8 @@ Feature-based structure keeps each domain self-contained (its own components, st
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/maershaa/React-Movie-Search-App.git
-cd React-Movie-Search-App
+git clone https://github.com/maershaa/MoviePulse.git
+cd MoviePulse
 ```
 
 ### 2. Install dependencies
