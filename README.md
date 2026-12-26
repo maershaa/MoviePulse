@@ -1,6 +1,6 @@
 # 🎬 React Movie Search App
 
-A single-page application for discovering movies and TV series, built with **React 19**, **React Router v7**, and **Vite**, powered by the **TMDB API**.
+A responsive SPA for searching movies and TV series, built with **React 19**, **React Router v7** and **Vite**, powered by the **TMDB API**.
 
 🇷🇺 [Читать на русском](./README.ru.md)
 
@@ -33,6 +33,7 @@ The project is built around a **feature-based architecture** with a clean separa
 - ⭐ Ratings & stats (popularity, revenue, runtime, etc.)
 - 🎯 Infinite scroll (via `IntersectionObserver`) instead of pagination
 - 🌙 Light / dark theme, managed through Context API
+- 📱 Responsive layout with a mobile-first adaptive header
 - ⚡ Lazy-loaded pages and modals for a lighter initial bundle
 - 🔝 Throttled "scroll to top" button
 - 💬 Preview & review modals
@@ -87,7 +88,7 @@ Feature-based structure keeps each domain self-contained (its own components, st
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/React-Movie-Search-App.git
+git clone https://github.com/maershaa/React-Movie-Search-App.git
 cd React-Movie-Search-App
 ```
 
@@ -130,25 +131,16 @@ npm run dev
 | `npm run lint`    | Run ESLint                           |
 | `npm run deploy`  | Build & deploy to GitHub Pages       |
 
-> Note: `npm run deploy` builds locally and pushes `dist/`, so make sure your `.env` is filled in on your machine before deploying — the TMDB keys get baked into that build.
+> Note: `npm run deploy` builds locally and pushes `dist/`, so make sure your `.env` is filled in on your machine before deploying — the TMDB keys get baked into that build (and are therefore visible in the client code).
 
-## 📈 Possible Improvements
+## ⚠️ Known Limitations
 
-- 🔎 Filtering by genre and release year
-- ❤️ Favorites / watchlist
-- ⚡ React Query for API caching
-- 📱 PWA support
-- 🔐 User authentication
-- ✅ Unit tests for hooks and components
+- TMDB can be slow or unreachable with some ISPs and in some regions. If data doesn't load, try again or use a different network / DNS / VPN.
+- API keys are used on the client side. A server-side proxy would be the proper solution for production.
 
 ## 📄 License
 
 Built for learning and portfolio purposes.
-
-## ⚠️ Known limitations
-
-TMDB can be slow or unreachable with some ISPs and in some regions. If data
-doesn't load, try again or use a different network / DNS / VPN.
 
 ---
 
